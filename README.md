@@ -159,3 +159,17 @@ OutputLens is a risk analysis platform and does not provide investment advice, r
 ### Institutional Risk Intelligence
 
 **Understand Risk. Quantify Uncertainty. Make Better Decisions.**
+
+---
+
+## Technical Stack
+
+OutputLens is built with a modern, high-performance stack:
+
+- **Frontend**: React 18 with TypeScript and Vite.
+- **Styling**: Tailwind CSS with a custom HSL-based design system for a "Quant-Tech" aesthetic.
+- **UI Framework**: Shadcn UI and Radix UI primitives.
+- **Data Management**: TanStack Query (React Query) for efficient server state management.
+- **Backend/Auth**: Supabase (PostgreSQL) for authentication and data persistence.
+- **Analysis Engine**: Custom Monte Carlo simulation engine (Geometric Brownian Motion) implemented in TypeScript.
+- **Testing**: Vitest suite for quantitative logic verification.
