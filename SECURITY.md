@@ -1,21 +1,12 @@
-# Security Policy
+# Security
 
-## Supported Versions
+## Reporting a problem
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Please don't open a public issue. Email [userVatsal@outlook.com](mailto:userVatsal@outlook.com) with what you found and how to repeat it.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+## Guardrails in this repo
 
-## Reporting a Vulnerability
-
-Use this section to tell people how to report a vulnerability.
-
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+- Every push is scanned for leaked keys, including all past commits ([LeakGuard](https://github.com/userVatsal/leakguard)).
+- Row level security is turned on for the database tables, so the database itself limits who can read or change each row.
+- Payment, AI and service role keys live in Supabase's function settings. They must never be committed or given a `VITE_` prefix.
+- The risk engine's maths is covered by tests that run on every pull request.

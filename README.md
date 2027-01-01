@@ -159,3 +159,18 @@ OutputLens is a risk analysis platform and does not provide investment advice, r
 ### Institutional Risk Intelligence
 
 **Understand Risk. Quantify Uncertainty. Make Better Decisions.**
+
+---
+
+## For developers
+
+```bash
+npm install --no-package-lock
+npm run dev        # start the app
+npm test           # 15 tests on the risk engine
+npm run build
+```
+
+The risk engine is in `src/lib/engine`: price simulation (GBM and GARCH), market regime detection, value at risk and expected shortfall. The tests check it against known results, such as a 20% yearly volatility giving the right spread over a month.
+
+OutputLens describes risk. It is not financial advice.
