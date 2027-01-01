@@ -32,4 +32,4 @@ dist-ssr
 # Then run these two commands in the VS Code terminal:
 # git rm --cached .env
 # git commit -am "fix: remove .env from version control"
- 
+ .wrangler/

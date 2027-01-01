@@ -1,0 +1,10 @@
+# Cloudflare publishes only the files named here.
+/*
+!/index.html
+!/app.js
+!/engine.js
+!/engine.wasm
+!/store.js
+!/icon.svg
+!/style.css
+!/fonts
