@@ -119,7 +119,7 @@ export function runRegimeGBM(params: RegimeGBMParams): RegimeGBMResult {
     currentPrice,
     volatility: regimeParams.volatility,
     holdingPeriodDays,
-    drift: regimeParams.drift,
+    drift: regimeParams.drift / 100, // regime drift is in percent a year; runGBM expects a fraction
     paths,
     seed
   });
