@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OutputLens: remember why you made the trade</title>
+<meta name="description" content="Write down why you're making a trade once. OutputLens reads it back to you before the next one.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/sg.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="logo" href="#new">Output<b>Lens</b></a>
+  <nav aria-label="Main">
+    <a href="#new">New trade</a>
+    <a href="#trades">My trades</a>
+    <a href="#rules">My rules</a>
+  </nav>
+</header>
+<div id="example" class="example" hidden>
+  <p>These trades are made up, so you can see how it works.</p>
+  <button type="button" class="link" id="leave-example">Start with my own</button>
+</div>
+<main id="main" tabindex="-1"></main>
+<footer>
+  <p>OutputLens only repeats what you wrote. It doesn't know where prices are going, and nothing here is financial advice.</p>
+  <p>Your notes stay in this browser. We can't see them.</p>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="brief" aria-labelledby="brief-title">
+  <h2 id="brief-title">Your background, ready to paste</h2>
+  <p>Copy this into ChatGPT or any other chatbot, then ask your question.</p>
+  <textarea readonly aria-label="Background text"></textarea>
+  <div class="actions"><button type="button" class="main" id="brief-copy">Copy it</button><button type="button" class="link" id="brief-close">Close</button></div>
+</dialog>
+<noscript><p class="wrap">OutputLens needs JavaScript to remember your trades.</p></noscript>
+</body>
+</html>
